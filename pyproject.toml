@@ -7,7 +7,6 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
-
 [project]
 name = "z3c.breadcrumb"
 version = "4.1.dev0"
@@ -50,6 +49,13 @@ dependencies = [
 ]
 keywords = ["zope3", "breadcrumb", "adapter"]
 
+[project.optional-dependencies]
+test = [
+    "zope.container",
+    "zope.site",
+    "zope.testing",
+]
+
 [project.urls]
 Source = "https://github.com/zopefoundation/z3c.breadcrumb"
 Issues = "https://github.com/zopefoundation/z3c.breadcrumb/issues"
@@ -81,3 +87,7 @@ directory = "parts/htmlcov"
 [tool.setuptools.dynamic]
 readme = {file = ["README.rst", "src/z3c/breadcrumb/README.rst", "CHANGES.rst"]}
 
+[tool.zest-releaser]
+create-wheel = false
+extra-message = ""
+upload-pypi = false
