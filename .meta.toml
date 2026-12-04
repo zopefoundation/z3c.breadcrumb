@@ -2,7 +2,7 @@
 # https://github.com/zopefoundation/meta/tree/master/src/zope/meta/pure-python
 [meta]
 template = "pure-python"
-commit-id = "f63da99d"
+commit-id = "081fab28"
 
 [python]
 with-pypy = false
@@ -32,3 +32,6 @@ additional-rules = [
     "recursive-include src *.rst",
     "recursive-include src *.zcml",
     ]
+
+[pypi]
+trusted-publishing = true
